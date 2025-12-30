@@ -74,3 +74,5 @@ yarn.lock
 # Miscellaneous
 .serverless/
 .webpack/
+
+client/.git
